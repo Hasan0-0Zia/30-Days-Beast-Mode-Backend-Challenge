@@ -38,7 +38,7 @@ getIngredients()
         return mixIngredients(ingredients);
     })
     .then((mixedIngredients) => {
-        console.log("2. Step Complete:", mixedIngredients);
+        console.log("2. Step complete:", mixedIngredients);
 
         return freezeMixture(mixedIngredients);
     })
@@ -51,7 +51,7 @@ getIngredients()
         console.log("4. Final Product: ", finalProduct);
     })
     .catch((error) => {
-        console.error('Error:', error);
+        console.error('Error in ice cream making process:', error);
     });
 
 console.log("Ice cream making in progress...");
